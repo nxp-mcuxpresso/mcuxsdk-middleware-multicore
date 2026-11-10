@@ -2,26 +2,49 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-12-03T03:23:08Z",
+    "created": "2026-11-10T02:32:40Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "mcux-sdk-middleware-multicore-v26.09.00",
+  "name": "mcux-sdk-middleware-multicore-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/0500c056-6f56-4c62-a43d-b01e8bc18c28",
+  "documentNamespace": "https://nxp.com/spdx/474a554e-d774-4613-befb-632a0a74ef9c",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-0500c056-6f56-4c62-a43d-b01e8bc18c28",
+      "SPDXID": "SPDXRef-package-474a554e-d774-4613-befb-632a0a74ef9c",
       "name": "mcux-sdk-middleware-multicore",
-      "versionInfo": "v26.09.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-multicore",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
       "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-583980b2-e490-4449-a468-75dfc2e15591",
+      "name": "nxp-mcuxpresso/mcuxsdk-middleware-multicore",
+      "versionInfo": "v26.09.00",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: nxp-mcuxpresso",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "c15e5671-291f-44ec-8eab-e8c44ff5e5bd",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/nxp-mcuxpresso/mcuxsdk-middleware-multicore@v26.09.00",
+          "referenceType": "purl"
+        }
+      ],
       "filesAnalyzed": false
     },
     {
@@ -36,14 +59,14 @@
       "supplier": "NOASSERTION",
       "externalRefs": [
         {
-          "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:rpm/opensuse/openamp@2020.01-1.2?arch=aarch64",
-          "referenceType": "purl"
-        },
-        {
           "referenceCategory": "OTHER",
           "referenceLocator": "afc3e4d9-d830-4712-ba9f-cefd7b1e8300",
           "referenceType": "BlackDuck-ComponentOrigin"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:rpm/opensuse/openamp@2020.01-1.2?arch=aarch64",
+          "referenceType": "purl"
         }
       ],
       "filesAnalyzed": false
@@ -53,10 +76,15 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-0500c056-6f56-4c62-a43d-b01e8bc18c28"
+      "relatedSpdxElement": "SPDXRef-package-474a554e-d774-4613-befb-632a0a74ef9c"
     },
     {
-      "spdxElementId": "SPDXRef-package-0500c056-6f56-4c62-a43d-b01e8bc18c28",
+      "spdxElementId": "SPDXRef-package-474a554e-d774-4613-befb-632a0a74ef9c",
+      "relationshipType": "DYNAMIC_LINK",
+      "relatedSpdxElement": "SPDXRef-package-583980b2-e490-4449-a468-75dfc2e15591"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-474a554e-d774-4613-befb-632a0a74ef9c",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-package-9ea1d2e9-251b-42e5-9e6d-2f4a76f429d0"
     }
