@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+
+## [26.12.00]
+
+- Multicore SDK component versions:
+    - Multicore Manager (MCMgr) v5.4.0
+    - RPMsg-Lite v5.6.0
+
 ## [26.09.00]
 
 - Multicore SDK component versions:

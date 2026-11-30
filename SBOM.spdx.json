@@ -27,7 +27,7 @@
     {
       "SPDXID": "SPDXRef-package-583980b2-e490-4449-a468-75dfc2e15591",
       "name": "nxp-mcuxpresso/mcuxsdk-middleware-multicore",
-      "versionInfo": "v26.09.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "BSD-3-Clause",
       "licenseDeclared": "NOASSERTION",
       "downloadLocation": "NOASSERTION",
@@ -41,7 +41,7 @@
         },
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:github/nxp-mcuxpresso/mcuxsdk-middleware-multicore@v26.09.00",
+          "referenceLocator": "pkg:github/nxp-mcuxpresso/mcuxsdk-middleware-multicore@v26.12.00",
           "referenceType": "purl"
         }
       ],
